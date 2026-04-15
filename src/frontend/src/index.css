@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Lora";
+    --font-body: "General Sans";
+    --font-mono: monospace;
+    --radius: 0.625rem;
+
+    --background: 0.97 0.01 155;
+    --foreground: 0.2 0.03 155;
+    --card: 0.99 0.005 155;
+    --card-foreground: 0.2 0.03 155;
+    --popover: 0.99 0.005 155;
+    --popover-foreground: 0.2 0.03 155;
+
+    --primary: 0.35 0.15 155;
+    --primary-foreground: 0.98 0.005 155;
+
+    --secondary: 0.38 0.12 155;
+    --secondary-foreground: 0.96 0.005 155;
+    --muted: 0.92 0.01 155;
+    --muted-foreground: 0.45 0.02 155;
+
+    --accent: 0.65 0.15 155;
+    --accent-foreground: 0.98 0.005 155;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.005 25;
+
+    --border: 0.88 0.01 155;
+    --input: 0.88 0.01 155;
+    --ring: 0.35 0.15 155;
+
+    --chart-1: 0.6 0.18 155;
+    --chart-2: 0.65 0.15 85;
+    --chart-3: 0.55 0.12 30;
+    --chart-4: 0.7 0.14 40;
+    --chart-5: 0.5 0.1 150;
+
+    --sidebar: 0.97 0.01 155;
+    --sidebar-foreground: 0.2 0.03 155;
+    --sidebar-primary: 0.35 0.15 155;
+    --sidebar-primary-foreground: 0.98 0.005 155;
+    --sidebar-accent: 0.92 0.01 155;
+    --sidebar-accent-foreground: 0.3 0.03 155;
+    --sidebar-border: 0.88 0.01 155;
+    --sidebar-ring: 0.35 0.15 155;
+  }
+
+  .dark {
+    --background: 0.13 0.02 155;
+    --foreground: 0.92 0.01 150;
+    --card: 0.17 0.022 155;
+    --card-foreground: 0.92 0.01 150;
+    --popover: 0.17 0.022 155;
+    --popover-foreground: 0.92 0.01 150;
+
+    --primary: 0.65 0.18 155;
+    --primary-foreground: 0.13 0.02 155;
+
+    --secondary: 0.21 0.025 155;
+    --secondary-foreground: 0.82 0.01 150;
+    --muted: 0.21 0.025 155;
+    --muted-foreground: 0.52 0.015 155;
+
+    --accent: 0.7 0.12 85;
+    --accent-foreground: 0.13 0.02 85;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.92 0.01 25;
+
+    --border: 0.26 0.022 155;
+    --input: 0.26 0.022 155;
+    --ring: 0.65 0.18 155;
+
+    --chart-1: 0.6 0.18 155;
+    --chart-2: 0.65 0.15 85;
+    --chart-3: 0.55 0.12 30;
+    --chart-4: 0.7 0.14 40;
+    --chart-5: 0.5 0.1 150;
+
+    --sidebar: 0.17 0.022 155;
+    --sidebar-foreground: 0.92 0.01 150;
+    --sidebar-primary: 0.65 0.18 155;
+    --sidebar-primary-foreground: 0.13 0.02 155;
+    --sidebar-accent: 0.21 0.025 155;
+    --sidebar-accent-foreground: 0.82 0.01 150;
+    --sidebar-border: 0.26 0.022 155;
+    --sidebar-ring: 0.65 0.18 155;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 10px 25px -5px rgba(27, 67, 50, 0.1);
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 8px -1px rgba(27, 67, 50, 0.08);
+  }
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("/assets/fonts/Lora.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+}

@@ -1,0 +1,21 @@
+{
+  "overview": "A modern, polished single-page restaurant website for Amberleaf Restaurant in Srinagar. Features a hero header, sticky navigation with smooth scrolling, a menu display, about info, contact details, and an embedded map — all in a deep forest green color scheme.",
+  "features": [
+    "Sticky navigation with smooth scrolling to all sections",
+    "Hero header with restaurant branding and tagline",
+    "Menu section with four dishes and prices in rupees",
+    "About section with restaurant story",
+    "Contact section with address, phone, and Google Maps embed",
+    "Responsive design with deep forest green color scheme"
+  ],
+  "category": "restaurant",
+  "tags": [
+    "restaurant",
+    "showcase",
+    "single-page",
+    "green",
+    "srinagar",
+    "food"
+  ],
+  "last_updated": "2026-04-14T11:02:52.468Z"
+}
